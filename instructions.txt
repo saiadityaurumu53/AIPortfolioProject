@@ -1,0 +1,18 @@
+
+
+command used:
+
+npm install -g @sanity/cli
+
+this is to install the sanity cli
+
+C:\Users\saiad\AppData\Roaming\npm here removed @sanity related files and then 
+
+
+https://www.sanity.io/docs/apis-and-sdks/sanity-typegen 
+=> this is to extract the schema files and generate 
+
+
+
+1. Aceturnity UI
+npx shadcn@latest add @aceternity/background-ripple-effect
